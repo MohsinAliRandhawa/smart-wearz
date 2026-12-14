@@ -69,7 +69,7 @@ export function Header() {
   return (
     <>
       <header className="sticky top-0 z-30 border-b border-line bg-bg/85 backdrop-blur-xl">
-        <div className="mx-auto flex max-w-[1180px] items-center gap-2.5 px-4 py-2.5 sm:gap-5 sm:px-5 sm:py-3.5">
+        <div className="mx-auto flex max-w-[1180px] items-center gap-2.5 px-4 py-2 sm:gap-5 sm:px-5 sm:py-3.5">
           <Link href="/" className="font-display shrink-0 whitespace-nowrap text-base font-extrabold sm:text-[22px]">
             <span className="inline-flex items-center gap-2">
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -151,12 +151,12 @@ export function Header() {
               hamburger show on laptop too. Plain utilities only. */}
           <button
             type="button"
-            className="grid h-10 w-10 shrink-0 cursor-pointer place-items-center rounded-full border border-line bg-card transition hover:text-accent md:hidden"
+            className="grid h-9 w-9 shrink-0 cursor-pointer place-items-center rounded-full border border-line bg-card transition hover:text-accent md:hidden"
             onClick={() => (menuOpen ? closeMenu() : setMenuOpen(true))}
             aria-expanded={menuOpen}
             aria-label="Toggle menu"
           >
-            {menuOpen ? <X size={18} aria-hidden /> : <Menu size={19} aria-hidden />}
+            {menuOpen ? <X size={16} aria-hidden /> : <Menu size={17} aria-hidden />}
           </button>
         </div>
         {searchOpen ? (
