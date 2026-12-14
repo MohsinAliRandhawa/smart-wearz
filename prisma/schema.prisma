@@ -1,0 +1,102 @@
+// Smart Wearz store database.
+// Local development uses SQLite (single file, no cloud account needed).
+// To move to Postgres later: change provider to "postgresql", point
+// DATABASE_URL at the Postgres database, and run `npx prisma db push`.
+// The models below avoid SQLite-only features so the switch stays easy.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Product {
+  id             String           @id @default(cuid())
+  name           String
+  slug           String           @unique
+  description    String
+  details        String           @default("")
+  category       String           @default("Hoodies")
+  // Prices are whole rupees (integer) — never floating point money.
+  price          Int
+  compareAtPrice Int?
+  deliveryCharge Int @default(250)
+  imageUrl       String           @default("/products/cloud-classic.svg")
+  images         String           @default("[]")
+  // Demo-art colours from the original template; editable in admin.
+  color          String           @default("#9fb8a0")
+  bgColor        String           @default("#e5f0e4")
+  badge          String?
+  featured       Boolean          @default(false)
+  active         Boolean          @default(true)
+  createdAt      DateTime         @default(now())
+  updatedAt      DateTime         @updatedAt
+  variants       ProductVariant[]
+}
+
+model ProductVariant {
+  id            String  @id @default(cuid())
+  productId     String
+  product       Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  size          String // S, M, L, XL, XXL
+  color         String
+  sku           String  @unique
+  stock         Int     @default(0)
+  priceOverride Int?
+
+  @@unique([productId, size, color])
+  @@index([productId])
+}
+
+model Order {
+  id             String      @id @default(cuid())
+  orderNumber    String      @unique
+  idempotencyKey String      @unique
+  customerName   String
+  phone          String
+  city           String
+  address        String
+  notes          String?
+  subtotal       Int
+  deliveryFee    Int
+  total          Int
+  paymentMethod  String      @default("cod") // cash on delivery first
+  status         String      @default("pending") // pending, confirmed, shipped, delivered, cancelled
+  // Merchant WhatsApp notification (Meta Cloud API). Never blocks the order.
+  notificationStatus String   @default("pending_setup") // pending_setup, sent, failed
+  notificationError  String?
+  notifiedAt         DateTime?
+  createdAt      DateTime    @default(now())
+  updatedAt      DateTime    @updatedAt
+  items          OrderItem[]
+
+  @@index([phone])
+  @@index([status])
+}
+
+model OrderItem {
+  id          String  @id @default(cuid())
+  orderId     String
+  order       Order   @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  // Snapshot fields: later catalog edits must never rewrite order history.
+  variantId   String?
+  productName String
+  size        String
+  color       String
+  unitPrice   Int
+  quantity    Int
+
+  @@index([orderId])
+}
+
+// Editable store-wide settings (key/value), managed from the admin panel.
+// Example: key "marqueeLines" holds the home page scrolling headline lines
+// as a JSON array of strings.
+model StoreSetting {
+  key       String   @id
+  value     String
+  updatedAt DateTime @updatedAt
+}

@@ -1,0 +1,16 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="lavender dream hoodie">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#efeaff"/></linearGradient>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".45"/><stop offset=".5" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity=".22"/></linearGradient></defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<circle cx="400" cy="385" r="285" fill="#efeaff"/>
+<circle cx="400" cy="385" r="285" fill="none" stroke="#b9a7e6" stroke-opacity=".35" stroke-width="3" stroke-dasharray="8 12"/>
+<ellipse cx="400" cy="705" rx="240" ry="34" fill="#14141a" opacity=".14"/>
+<path d="M205 175Q400 110 595 175L745 285 700 545 625 515V680Q400 712 175 680V515L100 545 55 285Z" fill="#b9a7e6"/>
+<path d="M205 175Q400 110 595 175L745 285 700 545 625 515V680Q400 712 175 680V515L100 545 55 285Z" fill="url(#g)"/>
+<path d="M295 155Q400 45 505 155Q478 255 400 282Q322 255 295 155Z" fill="#9b8cc1"/>
+<path d="M335 158Q400 85 465 158Q445 228 400 248Q355 228 335 158Z" fill="#6b6185" opacity=".6"/>
+<path d="M368 300v120M432 300v120" stroke="#c7b9eb" stroke-width="9" stroke-linecap="round"/><circle cx="368" cy="428" r="8" fill="#c7b9eb"/><circle cx="432" cy="428" r="8" fill="#c7b9eb"/><path d="M285 520h230l34 105H251Z" fill="#9b8cc1"/><path d="M285 520h230" stroke="#c7b9eb" stroke-width="6"/>
+<path d="M200 500v180M600 500v180" stroke="#9b8cc1" stroke-width="6" opacity=".7"/>
+<path d="M200 650Q400 682 600 650" stroke="#9b8cc1" stroke-width="10" fill="none" opacity=".55"/>
+<text x="400" y="758" text-anchor="middle" font-family="Sora, Inter, sans-serif" font-size="25" font-weight="700" letter-spacing="4" fill="#14141a" opacity=".45">SMART WEARZ</text>
+</svg>

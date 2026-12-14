@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.env
+.env.local
+prisma/dev.db
+prisma/dev.db-journal
+*.log
+.DS_Store
+
+# Firebase service-account keys must never be committed
+*firebase-adminsdk*.json
+service-account*.json
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json

@@ -1,0 +1,16 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="forest trail hoodie">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dff0e8"/></linearGradient>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".45"/><stop offset=".5" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity=".22"/></linearGradient></defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<circle cx="400" cy="385" r="285" fill="#dff0e8"/>
+<circle cx="400" cy="385" r="285" fill="none" stroke="#2f5d50" stroke-opacity=".35" stroke-width="3" stroke-dasharray="8 12"/>
+<ellipse cx="400" cy="705" rx="240" ry="34" fill="#14141a" opacity=".14"/>
+<path d="M245 150Q400 95 555 150L720 265 675 530 600 500V680Q400 712 200 680V500L125 530 80 265Z" fill="#2f5d50"/>
+<path d="M245 150Q400 95 555 150L720 265 675 530 600 500V680Q400 712 200 680V500L125 530 80 265Z" fill="url(#g)"/>
+<path d="M295 155Q400 45 505 155Q478 255 400 282Q322 255 295 155Z" fill="#274e43"/>
+<path d="M335 158Q400 85 465 158Q445 228 400 248Q355 228 335 158Z" fill="#1b362e" opacity=".6"/>
+<path d="M400 250v360" stroke="#597d73" stroke-width="7" stroke-dasharray="10 7"/><rect x="388" y="250" width="24" height="34" rx="7" fill="#597d73"/>
+<path d="M200 500v180M600 500v180" stroke="#274e43" stroke-width="6" opacity=".7"/>
+<path d="M200 650Q400 682 600 650" stroke="#274e43" stroke-width="10" fill="none" opacity=".55"/>
+<text x="400" y="758" text-anchor="middle" font-family="Sora, Inter, sans-serif" font-size="25" font-weight="700" letter-spacing="4" fill="#14141a" opacity=".45">SMART WEARZ</text>
+</svg>
