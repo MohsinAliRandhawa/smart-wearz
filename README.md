@@ -3,7 +3,7 @@
 A complete, production-deployed e-commerce store for **Smart Wearz**, a
 single-seller premium hoodies brand in Pakistan. Built end to end — storefront,
 admin panel, database, image hosting and deployment — and live at
-**[smart-wearz.vercel.app](https://smart-wearz.vercel.app)**.
+**[smartwearz.online](https://smartwearz.online)**.
 
 ![Smart Wearz storefront](docs/screenshots/home.png)
 
