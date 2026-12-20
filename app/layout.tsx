@@ -15,6 +15,20 @@ export const metadata: Metadata = {
     title: "Smart Wearz — Premium Hoodies",
     description: "Wear the calm. Own the day. 300+ GSM fleece hoodies, COD available.",
     type: "website",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Smart Wearz — Wear the calm. Own the day.",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Smart Wearz — Premium Hoodies",
+    description: "Wear the calm. Own the day. 300+ GSM fleece hoodies, COD available.",
+    images: ["/og-image.jpg"],
   },
 };
 
