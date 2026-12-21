@@ -4,6 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Size Guide",
   description: "Smart Wearz hoodie size chart in inches — chest, length and sleeve for S to XXL.",
+  alternates: { canonical: "/size-guide" },
 };
 
 const ROWS = [

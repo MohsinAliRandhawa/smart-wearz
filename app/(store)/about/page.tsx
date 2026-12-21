@@ -6,6 +6,7 @@ import { Reveal } from "@/components/store/reveal";
 export const metadata: Metadata = {
   title: "Why Smart Wearz",
   description: "Heavyweight 300+ GSM fleece hoodies made to last, with cash on delivery across Pakistan.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

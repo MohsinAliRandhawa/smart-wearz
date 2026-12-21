@@ -11,6 +11,7 @@ import { fuzzySearchProducts } from "@/lib/fuzzy-search";
 export const metadata: Metadata = {
   title: "Shop Hoodies",
   description: "Browse the full Smart Wearz hoodie collection. Cash on delivery across Pakistan.",
+  alternates: { canonical: "/shop" },
 };
 export const dynamic = "force-dynamic";
 

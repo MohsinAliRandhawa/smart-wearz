@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Banknote, RotateCcw, Shirt, Star, Truck } from "lucide-react";
 import { getAllActiveProducts, getFeaturedProducts } from "@/lib/data";
@@ -9,6 +10,10 @@ import { Newsletter } from "@/components/store/newsletter";
 import { CategoryChips } from "@/components/store/category-chips";
 
 export const dynamic = "force-dynamic";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const BENEFITS = [
   {

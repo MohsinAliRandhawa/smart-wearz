@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = { title: "Delivery & Exchange" };
+export const metadata: Metadata = {
+  title: "Delivery & Exchange",
+  alternates: { canonical: "/returns" },
+};
 
 export default function ReturnsPage() {
   return (

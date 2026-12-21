@@ -33,6 +33,15 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
+  const organizationJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "Smart Wearz",
+    url: siteUrl(),
+    logo: `${siteUrl()}/logo-dark.png`,
+    email: "smartwearzofficial@gmail.com",
+    slogan: "Wear the calm. Own the day.",
+  };
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
@@ -50,7 +59,13 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         {/* Enables scroll-reveal only when JS is available. */}
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js');try{var t=localStorage.getItem('sw-theme');if(t==='dark'||(!t&&/SamsungBrowser/i.test(navigator.userAgent)))document.documentElement.classList.add('dark')}catch(e){}" }} />
       </head>
-      <body>{children}</body>
+      <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        />
+        {children}
+      </body>
     </html>
   );
 }
